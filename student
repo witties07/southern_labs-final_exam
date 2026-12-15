@@ -1,0 +1,23 @@
+#AUTHOR: SIBUSISO TSHABALALA, 15 DECEMBER 2026
+
+PASS_MARK = 50:
+
+student_records = {
+
+                 student1 = "Name" : "Bob"
+		            "Exam_score" : "87"
+
+	         student2 = "Name" : "Peanut"
+		            "Exam_score" : "62"
+
+		 student3 = "Name" : "Valencia"
+		            "Examscore" : "71"
+
+		 student4 = "Name" : "Luna"
+		            "Exam_score" : "59"
+}
+
+if __name__ == "__main__":
+   main():
+
+       
