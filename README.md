@@ -1,4 +1,4 @@
-#AUTHOR: SIBUSISO TSHABLALALA
+#AUTHOR: SIBUSISO TSHABALALA
 
 Full name: Sibusiso Brian Tshabalala
 Date: 15 December 2026
